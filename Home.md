@@ -8,6 +8,15 @@ Please use the Issues to introduce a new proposal first. We will copy every acce
 - "[More talks from this speaker](https://github.com/aus-der-Technik/CCC-TV/wiki/More-talks-from-...-lists)" - List
 - "[More talks by the this topic](https://github.com/aus-der-Technik/CCC-TV/wiki/More-talks-from-...-lists)" - List
 
+## Branches
+*develop*
+This is the default branch for development. Please branch your work from this branch.
+
+*master*
+Here is the AppStore version located. The develop branch will be merged into this branch on a regular basis. 
+
+*libre*
+This is the uncensored version of the app. Changes from the develop branch will be merged into this branch on a regular bases. 
 
 ## FAQ
 
