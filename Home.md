@@ -4,8 +4,7 @@ We use this page to plan and discuss new features.
 Please use the Issues to introduce a new proposal first. We will copy every accepted Feature to the roadmap and we'll create a dedicated wiki page for further details. 
 
 ## Roadmap
-- Release into the Appstore (done, 13.01.2016)
-- Watchlist
+- Watchlist (mark talks I already seen)
 - "More talks from this Speaker" - List
 - "More talks by the this topic" - List
 
