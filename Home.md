@@ -5,7 +5,7 @@ Please use the Issues to introduce a new proposal first. We will copy every acce
 
 ## Roadmap
 - [Marker for new and unseen talks](https://github.com/aus-der-Technik/CCC-TV/wiki/Marker-for-new-and-unseen-talks)
-- "More talks from this Speaker" - List
+- "More talks from this speaker" - List
 - "More talks by the this topic" - List
 
 
